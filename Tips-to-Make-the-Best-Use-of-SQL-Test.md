@@ -3,7 +3,7 @@ Information really values for all of the businesses and hence it is to be organi
 
 **Resumes don't always tell the truth **
 
-Resumes have become widely unreliable since most of them are prepared in accordance with the job requirement. The resume and technical certificates are not enough in most of the cases to prove the real technical skills of the candidate. SQL is the language that is used in managing and querying a database and hence the candidate should excel in both theoretical and practical knowledge of SQL. Hence you should make use of the best hiring techniques like  to measure the talents and to select the right candidates for the final interview. Here are important tips to make the best use of in the hiring process. 
+Resumes have become widely unreliable since most of them are prepared in accordance with the job requirement. The resume and technical certificates are not enough in most of the cases to prove the real technical skills of the candidate. SQL is the language that is used in managing and querying a database and hence the candidate should excel in both theoretical and practical knowledge of SQL. Hence you should make use of the best hiring techniques like [sql online test](https://mettl.com/test/sql-dba-test/) to measure the talents and to select the right candidates for the final interview. Here are important tips to make the best use of SQL online test in the hiring process. 
 
 **Best test service provider **
 
